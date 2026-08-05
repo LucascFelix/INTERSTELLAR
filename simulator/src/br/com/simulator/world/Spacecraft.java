@@ -1,6 +1,8 @@
 package br.com.simulator.world;
 
-public class Spacecraft {
+import br.com.simulator.interfaces.Controlavel;
+
+public class Spacecraft implements Controlavel {
     private final String name = "Exodus"; // Nome da nave (Exodus)
     private final String origem = "Projeto Carter"; // Origem ou história da Nave.
 
@@ -24,14 +26,17 @@ public class Spacecraft {
         this.interstellarEngineRead = false;
 
     }
+    @Override
+    public void processarEntrada() {
+
+    }
+    @Override
+    public void atualizar() {
+
+    }
 
     /*
     Implementar os métodos da classe Nave
-    entrarNave()
-    sairNave()
-    addCrystal()
-    calculatePropulsionLevel()
-    activateEngine()
-    canTravel()
+
      */
 }
